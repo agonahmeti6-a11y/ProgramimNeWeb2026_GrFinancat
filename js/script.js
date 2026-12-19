@@ -30,6 +30,7 @@ if (search) {
     clearSearch.addEventListener("click", function () {
         search.value = "";
         searchConcepts();
+        search.focus();
     });
 }
 
@@ -37,11 +38,18 @@ if (search) {
 const planForm = document.getElementById("plan-form");
 
 if (planForm) {
+    const nameInput = document.getElementById("fullname");
     const formResult = document.getElementById("form-result");
+
+    function clearPlanError() {
+        nameInput.removeAttribute("aria-invalid");
+        nameInput.removeAttribute("aria-describedby");
+        formResult.classList.remove("error");
+    }
 
     function showPlan(event) {
         event.preventDefault();
-        const fullname = document.getElementById("fullname").value.trim();
+        const fullname = nameInput.value.trim();
         const email = document.getElementById("email").value;
         const goal = document.getElementById("goal").value;
         const amount = Number(document.getElementById("amount").value);
@@ -49,8 +57,10 @@ if (planForm) {
         if (fullname.length < 3) {
             formResult.textContent = "Emri duhet të ketë të paktën 3 karaktere.";
             formResult.classList.add("error");
+            nameInput.setAttribute("aria-invalid", "true");
+            nameInput.setAttribute("aria-describedby", formResult.id);
         } else {
-            formResult.classList.remove("error");
+            clearPlanError();
             formResult.textContent = "Plani demonstrues: " + fullname +
                 " (" + email + ") — " + goal + ", objektivi: " +
                 amount.toFixed(2) + " €. Asnjë e dhënë nuk u dërgua në server.";
@@ -59,6 +69,7 @@ if (planForm) {
 
     planForm.addEventListener("submit", showPlan);
     planForm.addEventListener("input", function () {
+        clearPlanError();
         formResult.textContent = "";
     });
     // Butoni aktivizohet pasi formulari ka kontrollin demonstrues.

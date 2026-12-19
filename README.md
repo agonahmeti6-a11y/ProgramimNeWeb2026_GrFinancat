@@ -26,17 +26,17 @@ Të tri faqet përdorin të njëjtën menu të bardhë, butona të gjelbër, tit
 
 ## Tri funksionet JavaScript
 
-- **Kërkimi** shfaq kartelat që e përmbajnë tekstin në titull, pa dalluar shkronjat e mëdha nga të voglat. Kur s’ka përputhje, shfaq një njoftim. Butoni pastron kërkimin dhe rikthen të gjitha kartelat.
-- **Formulari** përdor atributet HTML për të kontrolluar fushat e detyrueshme, formatin e emailit dhe shumën. JavaScript-i përdor `preventDefault()` për të ndalur dërgimin dhe kontrollon që emri të ketë të paktën tre karaktere pas `trim()`. Kur të dhënat janë të vlefshme, shfaq një përmbledhje demonstrimi.
+- **Kërkimi** shfaq kartelat që e përmbajnë tekstin në titull, pa dalluar shkronjat e mëdha nga të voglat. Kur s’ka përputhje, shfaq një njoftim. Butoni pastron kërkimin, rikthen të gjitha kartelat dhe kthen fokusin te fusha e kërkimit.
+- **Formulari** përdor atributet HTML për të kontrolluar fushat e detyrueshme, formatin e emailit dhe shumën. JavaScript-i përdor `preventDefault()` për të ndalur dërgimin dhe kontrollon që emri të ketë të paktën tre karaktere pas `trim()`. Për një emër tepër të shkurtër, fusha shënohet si e pavlefshme dhe lidhet me mesazhin e gabimit. Kur përdoruesi ndryshon të dhënat, shenja dhe mesazhi i gabimit pastrohen. Kur të dhënat janë të vlefshme, shfaqet një përmbledhje demonstrimi.
 - **Kuizi:** kontrollon nëse të pesë pyetjet kanë përgjigje, krahason përgjigjet me listën e saktë, llogarit pikët dhe mundëson rifillimin.
 
 ## Ndarja e punës (plotësohet me punën reale para dorëzimit)
 
 | Anëtari | Pjesa e realizuar | Commit-et (SHA) |
 |---|---|---|
-| Agon Ahmeti | [Përshkruaj punën reale] | [SHA] |
-| Arigon Ahmeti | [Përshkruaj punën reale] | [SHA] |
-| Të dy | [Puna e përbashkët dhe testimi real] | [SHA] |
+| Agon Ahmeti | Në pritje të kontributit individual. | — |
+| Arigon Ahmeti | Në pritje të kontributit individual. | — |
+| Të dy | Në pritje të dokumentimit të punës dhe testimit të përbashkët. | — |
 
 ## Burimet dhe deklarimi i AI-së
 
@@ -45,8 +45,8 @@ Të tri faqet përdorin të njëjtën menu të bardhë, butona të gjelbër, tit
 - Tekstet edukative dhe shembujt numerikë janë hartuar për projektin me ndihmën e ChatGPT; nuk janë kopjuar nga një material i jashtëm. Shembujt janë ilustrues dhe nuk përbëjnë këshillë financiare individuale.
 - AI: ChatGPT është përdorur për versionin fillestar të HTML-së, CSS-së, JavaScript-it, përmbajtjes, ilustrimeve dhe dokumentimit. Nuk përdoren biblioteka të jashtme. Studentët duhet ta shqyrtojnë kodin, ta kuptojnë, ta modifikojnë sipas nevojës dhe t'i regjistrojnë më poshtë verifikimet dhe ndryshimet e tyre reale. Mos e paraqitni punën e gjeneruar nga AI si kontribut të pavarur.
 - Codex ka bërë auditimin, ka shtuar listën në faqen Mëso, ka korrigjuar ikonën e skedës, njoftimet dhe sjelljen e formularit kur nuk ngarkohet JavaScript-i. Codex ekzekutoi testet e versionit para ridizajnimit dhe përditësoi HTML-në, CSS-në, asetet dhe dokumentimin për ridizajnimin. Codex riekzekutoi dhe dokumentoi testet e mëposhtme.
-- Verifikimet/ndryshimet nga Agon Ahmeti: [plotëso pas punës].
-- Verifikimet/ndryshimet nga Arigon Ahmeti: [plotëso pas punës].
+- Versioni fillestar i asistuar nga AI u publikua në commit-in `ae8488133c493d380c8db30f793100f28dad89ef`.
+- Me kërkesë të grupit, Codex implementoi dhe testoi kthimin e fokusit te kërkimi dhe lidhjen e fushës së emrit me mesazhin e gabimit. Puna dhe testet e këtij përditësimi i kreu Codex.
 
 ## Tetë testet e projektit
 
@@ -65,8 +65,8 @@ Më 26.11.2026, Codex riekzekutoi të tetë testet mbi kopjen lokale pas ridizaj
 
 - **Kontrolle shtesë.** Me skriptin të bllokuar në Chrome, klikimi ose Enter nuk ngarkuan një faqe të re dhe nuk shtuan të dhënat e formularit në URL. Të tri zonat e njoftimeve u gjetën me rolin `status` në pemën e aksesueshmërisë para çdo ndërveprimi. `node --check js/script.js` kaloi.
 - **Pamjet e verifikimit.** Gjashtë pamje të plota PNG, nga një për secilën faqe në secilën gjerësi, u ruajtën lokalisht në dosjen fqinje `Pamje FinancaPersonale`.
-- **NOT TESTED.** Leximi me lexues ekrani dhe verifikimi nga një commit në GitHub. Testimi i aksesueshmërisë u kufizua te tastiera dhe pema e aksesueshmërisë së Chrome. Nuk kishte një commit për t’u hapur dhe testuar.
-- **Versioni i testuar.** Kopja lokale pas ridizajnimit, datë 26.11.2026, pa SHA Git. Studentët regjistrojnë SHA-në dhe përsërisin testet mbi commit-in final përpara dorëzimit.
+- **Ritestimi pas përmirësimeve.** Codex i përsëriti tetë testet në Chrome 159.0.8154.59, në 360 px dhe 1000 px, me `file://` dhe HTTP lokal. Të tetë kaluan në të katër kombinimet, me 0 gabime në Console. Codex verifikoi gjithashtu që pas pastrimit fokusi kthehet te kërkimi, fusha e emrit lidhet me mesazhin kur është e pavlefshme dhe shënimi i gabimit hiqet pas korrigjimit.
+- **Kufijtë e testimit.** Kontrollet e aksesueshmërisë mbuluan tastierën dhe pemën e aksesueshmërisë së Chrome. Testimi me lexues ekrani mbetet për t’u bërë.
 
 ## Dorëzimi
 
