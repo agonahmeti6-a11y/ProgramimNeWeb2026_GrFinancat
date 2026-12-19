@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320">
+  <rect x="25" y="15" width="370" height="290" rx="35" fill="#cce5d4"/>
+  <rect x="60" y="38" width="280" height="210" rx="18" fill="#fff" stroke="#9dbca9" stroke-width="2"/>
+  <path d="M90 205h220M90 75v130" fill="none" stroke="#c7d9cf" stroke-width="3"/>
+  <rect x="110" y="157" width="33" height="48" rx="5" fill="#90c5a3"/>
+  <rect x="161" y="128" width="33" height="77" rx="5" fill="#63a880"/>
+  <rect x="212" y="140" width="33" height="65" rx="5" fill="#90c5a3"/>
+  <rect x="263" y="85" width="33" height="120" rx="5" fill="#176647"/>
+  <path d="M110 137l57-39 56 14 65-55" fill="none" stroke="#176647" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="288" cy="57" r="5" fill="#176647"/>
+  <rect x="54" y="223" width="138" height="72" rx="13" fill="#285b48"/>
+  <rect x="145" y="246" width="57" height="26" rx="7" fill="#538d70"/>
+  <circle cx="158" cy="259" r="4" fill="#e0f4e7"/>
+  <circle cx="328" cy="233" r="53" fill="#eec76f" stroke="#bc9343" stroke-width="3"/>
+  <circle cx="328" cy="233" r="42" fill="none" stroke="#bc9343" stroke-width="2"/>
+  <text x="328" y="251" text-anchor="middle" font-size="55" font-family="Arial,sans-serif" font-weight="bold" fill="#765421">€</text>
+</svg>

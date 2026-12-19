@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planifikimi | Mëso financat personale</title>
+    <link rel="icon" href="images/financat.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="container navigation" aria-label="Menuja kryesore">
+            <a class="logo" href="index.html">FinancaPersonale</a>
+            <div class="menu">
+                <a href="index.html">Ballina</a>
+                <a href="meso.html">Mëso</a>
+                <a href="planifikimi.html" aria-current="page">Planifikimi</a>
+            </div>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="page-intro planning-intro">
+            <div>
+                <p class="eyebrow">Planifikim financiar</p>
+                <h1>Planifiko një objektiv financiar</h1>
+                <p>Vendos një qëllim, përcakto shumën dhe shiko përmbledhjen e planit tënd.</p>
+            </div>
+            <img src="images/planifikimi.webp" alt="Shigjetë në qendër të objektivit dhe monedha të arta">
+        </section>
+        <section class="planning section">
+            <div class="card form-card">
+                <h2>Krijo planin</h2>
+                <p>Formular demonstrues. Nuk dërgon dhe nuk ruan të dhëna në server.</p>
+                <noscript><p>Aktivizo JavaScript-in për të parë planin demonstrues.</p></noscript>
+                <form id="plan-form">
+                    <label for="fullname">Emri dhe mbiemri</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Emri yt" required>
+                    <label for="email">Emaili</label>
+                    <input type="email" id="email" name="email" placeholder="emri@example.com" required>
+                    <label for="goal">Objektivi financiar</label>
+                    <select id="goal" name="goal" required>
+                        <option value="">Zgjidh një objektiv</option>
+                        <option value="Fondi emergjent">Fondi emergjent</option>
+                        <option value="Studimet">Studimet</option>
+                        <option value="Udhëtimi">Udhëtimi</option>
+                        <option value="Objektiv tjetër">Objektiv tjetër</option>
+                    </select>
+                    <label for="amount">Shuma që dëshiron të kursesh (€)</label>
+                    <input type="number" id="amount" name="amount" min="0.01" step="0.01" placeholder="100" required>
+                    <button type="submit" disabled>Shfaq planin</button>
+                    <p id="form-result" class="message" role="status"></p>
+                </form>
+            </div>
+            <aside class="advice">
+                <h2>Këshilla për planifikim</h2>
+                <ul class="advice-list">
+                    <li><span class="icon icon-target" aria-hidden="true"></span><p><strong>Vendos një qëllim realist</strong>Zgjidh një shumë që i përshtatet buxhetit tënd.</p></li>
+                    <li><span class="icon icon-clipboard" aria-hidden="true"></span><p><strong>Kurse rregullisht</strong>Për të kursyer 120 € në gjashtë muaj, syno 20 € çdo muaj.</p></li>
+                    <li><span class="icon icon-chart" aria-hidden="true"></span><p><strong>Rishiko planin</strong>Kontrollo përparimin dhe përshtate planin sipas nevojës.</p></li>
+                </ul>
+            </aside>
+        </section>
+    </main>
+    <footer><div class="container footer-row">
+        <a class="logo" href="index.html">FinancaPersonale</a>
+        <nav aria-label="Menuja në fund të faqes"><a href="index.html">Ballina</a><a href="meso.html">Mëso</a><a href="planifikimi.html">Planifikimi</a></nav>
+        <small>© 2026 FinancaPersonale · Projekt studentor</small>
+    </div></footer>
+</body>
+</html>

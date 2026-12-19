@@ -1,0 +1,15 @@
+*.zip
+*.tmp
+*.temp
+*.bak
+*.log
+*.swp
+*.swo
+*~
+.tmp/
+.temp/
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+Desktop.ini

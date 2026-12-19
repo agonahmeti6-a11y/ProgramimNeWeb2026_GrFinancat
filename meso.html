@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mëso dhe kuiz | Mëso financat personale</title>
+    <link rel="icon" href="images/financat.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="container navigation" aria-label="Menuja kryesore">
+            <a class="logo" href="index.html">FinancaPersonale</a>
+            <div class="menu">
+                <a href="index.html">Ballina</a>
+                <a href="meso.html" aria-current="page">Mëso</a>
+                <a href="planifikimi.html">Planifikimi</a>
+            </div>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="page-intro">
+            <div>
+                <p class="eyebrow">Mëso</p>
+                <h1>Konceptet bazë të financave personale</h1>
+                <p>Njihu me konceptet kryesore që të ndihmojnë të menaxhosh më mirë paratë e tua.</p>
+            </div>
+            <img src="images/meso.webp" alt="Dy libra dhe një bimë me gjethe të gjelbra">
+        </section>
+        <section class="section learning">
+            <aside class="advice">
+                <h2>Këshilla praktike</h2>
+                <ul class="tips">
+                    <li>Planifiko të ardhurat dhe shpenzimet.</li>
+                    <li>Kurse para çdo muaj.</li>
+                    <li>Kupto mënyrën e llogaritjes së interesit.</li>
+                    <li>Krijo një fond për raste emergjente.</li>
+                </ul>
+            </aside>
+            <div>
+                <h2 class="sr-only">Konceptet financiare</h2>
+                <label for="search" class="sr-only">Kërko sipas titullit</label>
+                <div class="search-row">
+                    <input type="search" id="search" placeholder="Kërko sipas titullit, p.sh. kursimi">
+                    <button type="button" id="clear-search" class="secondary">Pastro kërkimin</button>
+                </div>
+                <p id="no-results" role="status"></p>
+                <div class="cards three-cards" id="concepts">
+                    <article class="card concept"><span class="icon icon-wallet" aria-hidden="true"></span><h3>Buxheti</h3><p>Buxheti është një plan i të ardhurave dhe shpenzimeve për një periudhë të caktuar.</p><p class="example"><strong>Shembull:</strong> Me 500 € të ardhura dhe 400 € shpenzime, mbeten 100 €.</p></article>
+                    <article class="card concept"><span class="icon icon-pig" aria-hidden="true"></span><h3>Kursimi</h3><p>Kursimi është pjesa e parave që nuk shpenzohet sot, por ruhet për të ardhmen.</p><p class="example"><strong>Shembull:</strong> Duke kursyer 25 € çdo muaj, pas 12 muajsh ke 300 € pa interes.</p></article>
+                    <article class="card concept"><span class="icon icon-percent" aria-hidden="true"></span><h3>Interesi i thjeshtë</h3><p>Interesi llogaritet vetëm mbi shumën fillestare, sipas normës dhe kohës.</p><p class="example"><strong>Shembull:</strong> 200 € me 5% interes në vit japin 10 € interes pas një viti.</p></article>
+                    <article class="card concept"><span class="icon icon-cart" aria-hidden="true"></span><h3>Shpenzimet</h3><p>Shpenzimet janë paratë që përdorim për nevoja ose dëshira. Disa përsëriten çdo muaj, të tjerat ndryshojnë.</p><p class="example"><strong>Shembull:</strong> Qiraja është zakonisht fikse, ndërsa ushqimi mund të ndryshojë.</p></article>
+                    <article class="card concept"><span class="icon icon-chart" aria-hidden="true"></span><h3>Interesi i përbërë</h3><p>Interesi llogaritet mbi shumën fillestare dhe interesin e shtuar më parë.</p><p class="example"><strong>Shembull:</strong> 100 € me 10% interes të përbërë çdo vit bëhen 121 € pas dy vitesh.</p></article>
+                    <article class="card concept"><span class="icon icon-shield" aria-hidden="true"></span><h3>Fondi emergjent</h3><p>Është një rezervë kursimesh për shpenzime të papritura ose humbje të të ardhurave.</p><p class="example"><strong>Shembull:</strong> Një rezervë prej 300 € mund të mbulojë një riparim të papritur.</p></article>
+                </div>
+            </div>
+        </section>
+        <section class="section quiz-panel" id="kuizi">
+            <div class="quiz-intro">
+                <span class="icon icon-trophy" aria-hidden="true"></span>
+                <div><h2>Testo njohuritë e tua!</h2><p>Zgjidh nga një përgjigje për secilën nga pesë pyetjet e kuizit financiar.</p></div>
+            </div>
+            <form id="quiz-form">
+                <fieldset><legend>1. Çfarë është buxheti?</legend>
+                    <label class="option"><input type="radio" name="q1" value="a"> Një plan i të ardhurave dhe shpenzimeve</label>
+                    <label class="option"><input type="radio" name="q1" value="b"> Një lloj kredie</label>
+                    <label class="option"><input type="radio" name="q1" value="c"> Një tarifë bankare</label>
+                </fieldset>
+                <fieldset><legend>2. Nëse merr 500 € dhe shpenzon 350 €, sa para mbeten?</legend>
+                    <label class="option"><input type="radio" name="q2" value="a"> 100 €</label>
+                    <label class="option"><input type="radio" name="q2" value="b"> 150 €</label>
+                    <label class="option"><input type="radio" name="q2" value="c"> 350 €</label>
+                </fieldset>
+                <fieldset><legend>3. Sa kursen për 6 muaj nëse ruan 20 € në muaj pa interes?</legend>
+                    <label class="option"><input type="radio" name="q3" value="a"> 60 €</label>
+                    <label class="option"><input type="radio" name="q3" value="b"> 100 €</label>
+                    <label class="option"><input type="radio" name="q3" value="c"> 120 €</label>
+                </fieldset>
+                <fieldset><legend>4. Sa është interesi i thjeshtë për 100 € me normë vjetore 5% pas një viti?</legend>
+                    <label class="option"><input type="radio" name="q4" value="a"> 5 €</label>
+                    <label class="option"><input type="radio" name="q4" value="b"> 10 €</label>
+                    <label class="option"><input type="radio" name="q4" value="c"> 50 €</label>
+                </fieldset>
+                <fieldset><legend>5. Mbi çfarë llogaritet interesi i përbërë?</legend>
+                    <label class="option"><input type="radio" name="q5" value="a"> Vetëm mbi shumën fillestare</label>
+                    <label class="option"><input type="radio" name="q5" value="b"> Mbi shumën fillestare dhe interesin e akumuluar</label>
+                    <label class="option"><input type="radio" name="q5" value="c"> Vetëm mbi shpenzimet mujore</label>
+                </fieldset>
+                <div class="actions"><button type="submit">Shiko rezultatin</button><button type="button" class="secondary" id="restart-quiz">Rifillo kuizin</button></div>
+                <p id="quiz-result" class="message" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <footer><div class="container footer-row">
+        <a class="logo" href="index.html">FinancaPersonale</a>
+        <nav aria-label="Menuja në fund të faqes"><a href="index.html">Ballina</a><a href="meso.html">Mëso</a><a href="planifikimi.html">Planifikimi</a></nav>
+        <small>© 2026 FinancaPersonale · Projekt studentor</small>
+    </div></footer>
+</body>
+</html>
