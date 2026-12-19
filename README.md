@@ -34,7 +34,7 @@ Të tri faqet përdorin të njëjtën menu të bardhë, butona të gjelbër, tit
 
 | Anëtari | Pjesa e realizuar | Commit-et (SHA) |
 |---|---|---|
-| Agon Ahmeti | Në pritje të kontributit individual. | — |
+| Agon Ahmeti | Ndryshoi manualisht tekstin e njoftimit që shfaqet kur kërkimi në faqen Mëso nuk gjen kartela. | Ky commit |
 | Arigon Ahmeti | Në pritje të kontributit individual. | — |
 | Të dy | Në pritje të dokumentimit të punës dhe testimit të përbashkët. | — |
 
@@ -47,6 +47,7 @@ Të tri faqet përdorin të njëjtën menu të bardhë, butona të gjelbër, tit
 - Codex ka bërë auditimin, ka shtuar listën në faqen Mëso, ka korrigjuar ikonën e skedës, njoftimet dhe sjelljen e formularit kur nuk ngarkohet JavaScript-i. Codex ekzekutoi testet e versionit para ridizajnimit dhe përditësoi HTML-në, CSS-në, asetet dhe dokumentimin për ridizajnimin. Codex riekzekutoi dhe dokumentoi testet e mëposhtme.
 - Versioni fillestar i asistuar nga AI u publikua në commit-in `ae8488133c493d380c8db30f793100f28dad89ef`.
 - Me kërkesë të grupit, Codex implementoi dhe testoi kthimin e fokusit te kërkimi dhe lidhjen e fushës së emrit me mesazhin e gabimit. Puna dhe testet e këtij përditësimi i kreu Codex.
+- Në përditësimin e njoftimit të kërkimit, Agoni ndryshoi tekstin me dorë. Codex verifikoi ndryshimin dhe dokumentoi testet. Agoni nuk raportoi rezultate testimi për këtë ndryshim.
 
 ## Tetë testet e projektit
 
@@ -66,6 +67,7 @@ Më 26.11.2026, Codex riekzekutoi të tetë testet mbi kopjen lokale pas ridizaj
 - **Kontrolle shtesë.** Me skriptin të bllokuar në Chrome, klikimi ose Enter nuk ngarkuan një faqe të re dhe nuk shtuan të dhënat e formularit në URL. Të tri zonat e njoftimeve u gjetën me rolin `status` në pemën e aksesueshmërisë para çdo ndërveprimi. `node --check js/script.js` kaloi.
 - **Pamjet e verifikimit.** Gjashtë pamje të plota PNG, nga një për secilën faqe në secilën gjerësi, u ruajtën lokalisht në dosjen fqinje `Pamje FinancaPersonale`.
 - **Ritestimi pas përmirësimeve.** Codex i përsëriti tetë testet në Chrome 159.0.8154.59, në 360 px dhe 1000 px, me `file://` dhe HTTP lokal. Të tetë kaluan në të katër kombinimet, me 0 gabime në Console. Codex verifikoi gjithashtu që pas pastrimit fokusi kthehet te kërkimi, fusha e emrit lidhet me mesazhin kur është e pavlefshme dhe shënimi i gabimit hiqet pas korrigjimit.
+- **Verifikimi i njoftimit të kërkimit.** Codex përsëriti testet 3, 4, 7 dhe 8 në Chrome 159.0.8154.59 përmes HTTP lokal, në 360 px dhe 1000 px. Të katër kaluan në të dyja gjerësitë. Kërkimi `xyz` shfaqi tekstin e ri dhe asnjë kartelë. Kërkimi `kursimi` e hoqi njoftimin dhe pastrimi riktheu gjashtë kartelat dhe fokusin. Kuizi trajtoi përgjigjet e paplota, shfaqi 5/5, 4/5 dhe 0/5, dhe rifillimi pastroi zgjedhjet dhe rezultatin. Konsola regjistroi 0 gabime JavaScript.
 - **Kufijtë e testimit.** Kontrollet e aksesueshmërisë mbuluan tastierën dhe pemën e aksesueshmërisë së Chrome. Testimi me lexues ekrani mbetet për t’u bërë.
 
 ## Dorëzimi
