@@ -22,21 +22,21 @@ Nuk nevojiten databazë, backend, API, login apo instalim i bibliotekave. Formul
 - **Mëso** paraqet këshillat pranë kërkimit dhe gjashtë kartelave, me panelin e kuizit poshtë. Përshkrimet, shembujt dhe pyetjet mbeten të plota.
 - **Planifikimi** vendos formularin me katër fusha pranë këshillave. Ilustrimi i objektivit shfaqet në hyrje. Formulari vazhdon të shfaqë vetëm një përmbledhje demonstrimi.
 
-Të tri faqet përdorin të njëjtën menu të bardhë, butona të gjelbër, tituj Georgia dhe kartela me hije të lehta. Paraqitja kalon në një kolonë në 360 px. Ndryshimet janë në HTML, CSS dhe imazhet lokale. Skedari JavaScript mbeti identik.
+Të tri faqet përdorin të njëjtën menu të bardhë, butona të gjelbër, tituj Georgia dhe kartela me hije të lehta. Paraqitja kalon në një kolonë në 360 px. Ridizajnimi fillestar preku HTML-në, CSS-në dhe imazhet lokale.
 
 ## Tri funksionet JavaScript
 
 - **Kërkimi** shfaq kartelat që e përmbajnë tekstin në titull, pa dalluar shkronjat e mëdha nga të voglat. Kur s’ka përputhje, shfaq një njoftim. Butoni pastron kërkimin, rikthen të gjitha kartelat dhe kthen fokusin te fusha e kërkimit.
 - **Formulari** përdor atributet HTML për të kontrolluar fushat e detyrueshme, formatin e emailit dhe shumën. JavaScript-i përdor `preventDefault()` për të ndalur dërgimin dhe kontrollon që emri të ketë të paktën tre karaktere pas `trim()`. Për një emër tepër të shkurtër, fusha shënohet si e pavlefshme dhe lidhet me mesazhin e gabimit. Kur përdoruesi ndryshon të dhënat, shenja dhe mesazhi i gabimit pastrohen. Kur të dhënat janë të vlefshme, shfaqet një përmbledhje demonstrimi.
-- **Kuizi:** kontrollon nëse të pesë pyetjet kanë përgjigje, krahason përgjigjet me listën e saktë, llogarit pikët dhe mundëson rifillimin.
+- **Kuizi** kontrollon nëse të pesë pyetjet kanë përgjigje, krahason përgjigjet me listën e saktë, llogarit pikët dhe mundëson rifillimin.
 
-## Ndarja e punës (plotësohet me punën reale para dorëzimit)
+## Ndarja e punës
 
 | Anëtari | Pjesa e realizuar | Commit-et (SHA) |
 |---|---|---|
 | Agon Ahmeti | Ndryshoi manualisht tekstin e njoftimit që shfaqet kur kërkimi në faqen Mëso nuk gjen kartela. | `a95ac30179ff983cac2e4c0f7e748965f4d64180` |
-| Arigon Ahmeti | Ndryshoi manualisht mesazhin e validimit për emrat me më pak se tre karaktere në faqen Planifikimi. | Ky commit |
-| Të dy | Në pritje të dokumentimit të punës dhe testimit të përbashkët. | — |
+| Arigon Ahmeti | Ndryshoi manualisht mesazhin e validimit për emrat me më pak se tre karaktere në faqen Planifikimi. | `c491c523a971e0e9e55d7bde1d6603833a02abe5` |
+| Të dy | Publikuan kontributet individuale në të njëjtin repo nga llogaritë përkatëse. | Dy commit-et e shënuara më sipër |
 
 ## Burimet dhe deklarimi i AI-së
 
@@ -49,18 +49,19 @@ Të tri faqet përdorin të njëjtën menu të bardhë, butona të gjelbër, tit
 - Me kërkesë të grupit, Codex implementoi dhe testoi kthimin e fokusit te kërkimi dhe lidhjen e fushës së emrit me mesazhin e gabimit. Puna dhe testet e këtij përditësimi i kreu Codex.
 - Në përditësimin e njoftimit të kërkimit, Agoni ndryshoi tekstin me dorë. Codex verifikoi ndryshimin dhe dokumentoi testet. Agoni nuk raportoi rezultate testimi për këtë ndryshim.
 - Në përditësimin e formularit, Arigoni ndryshoi me dorë udhëzimin që shfaqet kur emri është tepër i shkurtër. Codex verifikoi ndryshimin dhe dokumentoi testet. Arigoni nuk raportoi rezultate testimi për këtë ndryshim.
+- Për versionin e dorëzimit, Codex korrigjoi drejtshkrimin e njoftimit të kërkimit, verifikoi SHA-të dhe atribuimin e commit-eve individuale, plotësoi tabelën e kontributeve dhe përsëriti testet e shfletuesit.
 
 ## Tetë testet e projektit
 
-Më 26.11.2026, Codex riekzekutoi të tetë testet mbi kopjen lokale pas ridizajnimit, në Windows me Chrome 158.0.8127.37 dhe Chrome DevTools. E gjithë tabela u verifikua në 360 px dhe 1000 px, si me hapje direkte nga disku (`file://`), ashtu edhe përmes një serveri lokal HTTP. Testet përdorën të dhëna fiktive.
+Tabela pasqyron rezultatet e auditimit për dorëzim, të kryer nga Codex në Windows me Chrome 159.0.8154.59 dhe Chrome DevTools. Të tetë testet kaluan në 360 px dhe 1000 px, me hapje nga disku (`file://`) dhe me HTTP lokal. Konsola regjistroi zero gabime JavaScript në të katër kombinimet. Testet përdorën të dhëna fiktive.
 
 | Nr. | Hapat | Rezultati i pritur | Rezultati real | Statusi |
 |---|---|---|---|---|
 | 1 | Hap të tri faqet dhe kliko secilën lidhje në menunë lart dhe në fund të faqes. Në ballinë kontrollo dy imazhet dhe dy butonat lidhës. Nga Planifikimi, kliko logon. Në Mëso kontrollo kartelat dhe listën. | Lidhjet hapin faqet përkatëse. Të dy imazhet e ballinës ngarkohen dhe kanë `alt`. Faqja Mëso ka gjashtë kartela dhe katër këshilla. | Punuan 9 nga 9 lidhjet lart dhe 9 nga 9 në fund, të dy butonat dhe logoja. Të dy WebP-të e ballinës u ngarkuan dhe kishin `alt`. U gjetën gjashtë kartela dhe katër këshilla. | PASS |
 | 2 | Cakto gjerësinë e dritares në 360 px dhe 1000 px. Krahaso `scrollWidth` me `clientWidth`, kontrollo kutitë dhe imazhet dhe lëviz me Tab në secilën faqe. | Pa lëvizje horizontale, mbivendosje ose prerje. Kartelat në një kolonë në 360 px dhe tri në 1000 px. Fokus i dukshëm. | Gjerësia e përmbajtjes u barazua me hapësirën e dukshme në të gjashta kombinimet faqe–gjerësi. Kartelat kishin 1 dhe 3 kolona. Pa mbivendosje ose prerje. Tab dha kontur të dukshëm prej 3 px. | PASS |
 | 3 | Në Mëso kërko `INTERESI`, pastaj `  iNtErEsI  `, `PËRBËRË` dhe `kursimi`. | Dy kartelat e interesit për dy kërkimet e para. Nga një kartelë për dy të fundit. | U shfaqën të dyja kartelat e interesit, pastaj vetëm “Interesi i përbërë” dhe vetëm “Kursimi”. | PASS |
-| 4 | Kërko `xyz`, kliko “Pastro kërkimin” dhe shkruaj vetëm hapësira. | Mesazh kur nuk ka kartela. Pas pastrimit ose kërkimit me hapësira shfaqen të gjashta. | Zero kartela me mesazhin “Nuk u gjet asnjë koncept”. Gjashtë kartela pas pastrimit dhe pas kërkimit me hapësira. | PASS |
-| 5 | Plotëso `A`, `test@example.com`, “Studimet” dhe `120`. Kliko “Shfaq planin”. Provo edhe emër me hapësira rreth `A` dhe vetëm hapësira. Më pas provo veçmas emër bosh, email të gabuar, objektiv të pazgjedhur, shuma `0`, `-1`, `0.011` dhe shumë bosh. | Kontrolli JS shfaq mesazhin për tre karaktere. Kontrolli HTML ndal fushat boshe dhe vlerat e pavlefshme. | Mesazhi “Emri duhet të ketë të paktën 3 karaktere.” u shfaq në të tri provat e JS-së. Në shtatë provat e tjera shfletuesi ndaloi formularin, fokusoi fushën përkatëse dhe dha mesazh validimi. | PASS |
+| 4 | Kërko `xyz`, pastaj `kursimi`. Kërko sërish `xyz`, kliko “Pastro kërkimin” dhe shkruaj vetëm hapësira. | Mesazhi shfaqet kur nuk ka kartela dhe hiqet kur ka përputhje. Pastrimi rikthen fokusin dhe të gjashta kartelat. Kërkimi vetëm me hapësira shfaq të gjashta kartelat. | `xyz` shfaqi zero kartela dhe mesazhin “Nuk u gjet asnjë koncept financiar. Provo një fjalë tjetër.” `kursimi` shfaqi një kartelë dhe hoqi mesazhin. Pastrimi riktheu gjashtë kartelat dhe fokusin. Vetëm hapësirat shfaqën gjashtë kartela. | PASS |
+| 5 | Plotëso `A`, `test@example.com`, “Studimet” dhe `120`. Kliko “Shfaq planin”. Provo edhe `A` me hapësira përreth dhe një emër vetëm me hapësira. Provo veçmas emër bosh, email bosh, `test`, `test@@example.com`, objektiv të pazgjedhur dhe shumën `0`, `-1`, `0.011` ose bosh. | Kontrolli JavaScript shfaq mesazhin për tre karaktere. Kontrolli HTML ndalon fushat boshe dhe vlerat e pavlefshme. | Mesazhi “Shkruaj emrin dhe mbiemrin me të paktën 3 karaktere.” u shfaq në të tri provat e JavaScript-it. Në nëntë provat e tjera, shfletuesi ndaloi formularin, fokusoi fushën përkatëse dhe dha një mesazh validimi. | PASS |
 | 6 | Përdor `Arta Test`, `test@example.com`, “Studimet” dhe `120`. Kliko “Shfaq planin”. Përsërite me `0.01` dhe kontrollo rrjetin, URL-në dhe ringarkimin. | Përmbledhje demonstrimi me të dhënat, `120.00 €` dhe pastaj `0.01 €`. Pa dërgim real ose ringarkim. | Përmbledhja tregoi emrin, emailin, objektivin dhe të dyja shumat e pritura. URL-ja dhe dokumenti mbetën të njëjtë. U regjistruan 0 kërkesa rrjeti nga dy dërgimet. | PASS |
 | 7 | Kliko “Shiko rezultatin” pa përgjigje dhe përsërite me vetëm pyetjen e parë të plotësuar. | Në të dy rastet shfaqet kërkesa për t’iu përgjigjur të gjitha pyetjeve. | Në të dy rastet u shfaq “Përgjigju të gjitha pyetjeve para se të shikosh rezultatin.” | PASS |
 | 8 | Zgjidh A, B, C, A, B dhe shfaq rezultatin. Ndrysho vetëm pyetjen 1 në B dhe shfaqe sërish. Kliko “Rifillo kuizin”. Provo ta dorëzosh bosh, pastaj provo B, A, A, B, A. Kontrollo Console gjatë testeve 1–8. | 5/5, pastaj 4/5. Rifillimi heq zgjedhjet dhe rezultatin. Pas rifillimit shfaqet gabim për kuizin bosh dhe 0/5 për të gjitha përgjigjet e gabuara. Pa gabime në Console. | U shfaqën 5/5 dhe 4/5. Rifillimi la 0 zgjedhje dhe rezultat bosh. Pas tij u verifikuan mesazhi i kuizit bosh dhe 0/5. Console regjistroi 0 gabime në të dyja mënyrat e hapjes. | PASS |

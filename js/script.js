@@ -20,7 +20,7 @@ if (search) {
             }
         }
         if (count === 0) {
-            noResults.textContent = "Nuk u gjet asnjë koncept financiare. Provo një fjale tjetër.";
+            noResults.textContent = "Nuk u gjet asnjë koncept financiar. Provo një fjalë tjetër.";
         } else {
             noResults.textContent = "";
         }
