@@ -1,78 +1,55 @@
 # Mëso financat personale
 
-Projekt përfundimtar për lëndën Programimi në Web 2026. Qëllimi është të shpjegojë buxhetin, kursimin dhe interesin me shembuj të thjeshtë, kuiz dhe planifikim demonstrues.
+Projekt përfundimtar për lëndën Programimi në Web 2026. Faqja shpjegon buxhetin, kursimin dhe interesin me shembuj, një kuiz dhe një formular demonstrues për planifikim financiar.
 
-## Autorët
+**Autorët**
 
-- Studenti 1: Agon Ahmeti
-- Studenti 2: Arigon Ahmeti
+Agon Ahmeti dhe Arigon Ahmeti
 
-## Si hapet projekti
+## Hapja e projektit
 
-1. Shkarko dhe çkompreso projektin.
-2. Në VS Code përdor File > Open Folder dhe zgjidh folderin e projektit.
-3. Hap `index.html` në shfletues (ose përdor Live Server në VS Code, nëse është instaluar).
-4. Përdor menunë për të kaluar ndërmjet tri faqeve.
+Shkarko ose klono [repository-n e projektit](https://github.com/agonahmeti6-a11y/ProgramimNeWeb2026_GrFinancat) dhe hap `index.html` në shfletues. Nga menuja kalon te **Ballina**, **Mëso** dhe **Planifikimi**. Mund ta hapësh edhe me Live Server në VS Code. Projekti përdor HTML, CSS dhe JavaScript dhe hapet pa instalim bibliotekash.
 
-Nuk nevojiten databazë, backend, API, login apo instalim i bibliotekave. Formulari është vetëm demonstrues.
+## Funksionet JavaScript
 
-## Ridizajnimi
-
-- **Ballina** vendos hyrjen dhe dy lidhjet pranë ilustrimit të kursimeve. Poshtë janë tri kartelat hyrëse, paneli i edukimit financiar dhe përmbledhja e përmbajtjes.
-- **Mëso** paraqet këshillat pranë kërkimit dhe gjashtë kartelave, me panelin e kuizit poshtë. Përshkrimet, shembujt dhe pyetjet mbeten të plota.
-- **Planifikimi** vendos formularin me katër fusha pranë këshillave. Ilustrimi i objektivit shfaqet në hyrje. Formulari vazhdon të shfaqë vetëm një përmbledhje demonstrimi.
-
-Të tri faqet përdorin të njëjtën menu të bardhë, butona të gjelbër, tituj Georgia dhe kartela me hije të lehta. Paraqitja kalon në një kolonë në 360 px. Ridizajnimi fillestar preku HTML-në, CSS-në dhe imazhet lokale.
-
-## Tri funksionet JavaScript
-
-- **Kërkimi** shfaq kartelat që e përmbajnë tekstin në titull, pa dalluar shkronjat e mëdha nga të voglat. Kur s’ka përputhje, shfaq një njoftim. Butoni pastron kërkimin, rikthen të gjitha kartelat dhe kthen fokusin te fusha e kërkimit.
-- **Formulari** përdor atributet HTML për të kontrolluar fushat e detyrueshme, formatin e emailit dhe shumën. JavaScript-i përdor `preventDefault()` për të ndalur dërgimin dhe kontrollon që emri të ketë të paktën tre karaktere pas `trim()`. Për një emër tepër të shkurtër, fusha shënohet si e pavlefshme dhe lidhet me mesazhin e gabimit. Kur përdoruesi ndryshon të dhënat, shenja dhe mesazhi i gabimit pastrohen. Kur të dhënat janë të vlefshme, shfaqet një përmbledhje demonstrimi.
-- **Kuizi** kontrollon nëse të pesë pyetjet kanë përgjigje, krahason përgjigjet me listën e saktë, llogarit pikët dhe mundëson rifillimin.
+- **Kërkimi** filtron gjashtë kartelat sipas titullit, pa dalluar shkronjat e mëdha nga të voglat. Kur s’ka përputhje, shfaq një njoftim. Butoni *Pastro kërkimin* rikthen kartelat dhe fokusin te fusha e kërkimit.
+- **Formulari** kontrollon fushat e detyrueshme, emailin dhe shumën me HTML. JavaScript-i kontrollon gjithashtu që emri të ketë të paktën tre karaktere pasi hiqen hapësirat në skaje. Për të dhëna të vlefshme shfaq një përmbledhje demonstrimi pa i dërguar në server.
+- **Kuizi** kontrollon përgjigjet e pesë pyetjeve, llogarit rezultatin dhe mundëson rifillimin.
 
 ## Ndarja e punës
 
-| Anëtari | Pjesa e realizuar | Commit-et (SHA) |
+| Autori | Kontributi individual | Commit-i |
 |---|---|---|
-| Agon Ahmeti | Ndryshoi manualisht tekstin e njoftimit që shfaqet kur kërkimi në faqen Mëso nuk gjen kartela. | `a95ac30179ff983cac2e4c0f7e748965f4d64180` |
-| Arigon Ahmeti | Ndryshoi manualisht mesazhin e validimit për emrat me më pak se tre karaktere në faqen Planifikimi. | `c491c523a971e0e9e55d7bde1d6603833a02abe5` |
-| Të dy | Publikuan kontributet individuale në të njëjtin repo nga llogaritë përkatëse. | Dy commit-et e shënuara më sipër |
+| Agon Ahmeti (`agonahmeti6-a11y`) | Ndryshoi manualisht njoftimin kur kërkimi në faqen Mëso nuk gjen kartela. | [`a95ac30179ff983cac2e4c0f7e748965f4d64180`](https://github.com/agonahmeti6-a11y/ProgramimNeWeb2026_GrFinancat/commit/a95ac30179ff983cac2e4c0f7e748965f4d64180) |
+| Arigon Ahmeti (`arigonahmeti`) | Ndryshoi manualisht mesazhin e validimit për emrat me më pak se tre karaktere në faqen Planifikimi. | [`c491c523a971e0e9e55d7bde1d6603833a02abe5`](https://github.com/agonahmeti6-a11y/ProgramimNeWeb2026_GrFinancat/commit/c491c523a971e0e9e55d7bde1d6603833a02abe5) |
 
-## Burimet dhe deklarimi i AI-së
+Të dy studentët publikuan kontributet e tyre në të njëjtin repository nga llogaritë përkatëse.
 
-- `images/financat.svg` dhe `images/kursimi.svg`: ilustrime SVG origjinale të krijuara me ndihmën e ChatGPT posaçërisht për këtë projekt; nuk janë kopjuar nga faqe të tjera. Grupit i lejohet t'i përdorë dhe përshtatë në projekt.
-- Burimi pamor i ridizajnimit është modeli “FinancaPersonale Website UI Mockup.png” i dhënë në kërkesë. `images/ballina.webp`, `images/edukimi.webp`, `images/meso.webp` dhe `images/planifikimi.webp` u krijuan me ImageGen për këtë projekt. Prompti kërkoi katër skena transparente në jeshile, mente dhe ar, me tabletë e arkë kursimi, libra e diplomim, libra e bimë dhe objektiv me monedha. Ilustrimet u eksportuan si skedarë lokalë WebP. `images/marka.svg` dhe `images/ikona-*.svg` janë vizatuar nga Codex për ridizajnimin.
-- Tekstet edukative dhe shembujt numerikë janë hartuar për projektin me ndihmën e ChatGPT; nuk janë kopjuar nga një material i jashtëm. Shembujt janë ilustrues dhe nuk përbëjnë këshillë financiare individuale.
-- AI: ChatGPT është përdorur për versionin fillestar të HTML-së, CSS-së, JavaScript-it, përmbajtjes, ilustrimeve dhe dokumentimit. Nuk përdoren biblioteka të jashtme. Studentët duhet ta shqyrtojnë kodin, ta kuptojnë, ta modifikojnë sipas nevojës dhe t'i regjistrojnë më poshtë verifikimet dhe ndryshimet e tyre reale. Mos e paraqitni punën e gjeneruar nga AI si kontribut të pavarur.
-- Codex ka bërë auditimin, ka shtuar listën në faqen Mëso, ka korrigjuar ikonën e skedës, njoftimet dhe sjelljen e formularit kur nuk ngarkohet JavaScript-i. Codex ekzekutoi testet e versionit para ridizajnimit dhe përditësoi HTML-në, CSS-në, asetet dhe dokumentimin për ridizajnimin. Codex riekzekutoi dhe dokumentoi testet e mëposhtme.
-- Versioni fillestar i asistuar nga AI u publikua në commit-in `ae8488133c493d380c8db30f793100f28dad89ef`.
-- Me kërkesë të grupit, Codex implementoi dhe testoi kthimin e fokusit te kërkimi dhe lidhjen e fushës së emrit me mesazhin e gabimit. Puna dhe testet e këtij përditësimi i kreu Codex.
-- Në përditësimin e njoftimit të kërkimit, Agoni ndryshoi tekstin me dorë. Codex verifikoi ndryshimin dhe dokumentoi testet. Agoni nuk raportoi rezultate testimi për këtë ndryshim.
-- Në përditësimin e formularit, Arigoni ndryshoi me dorë udhëzimin që shfaqet kur emri është tepër i shkurtër. Codex verifikoi ndryshimin dhe dokumentoi testet. Arigoni nuk raportoi rezultate testimi për këtë ndryshim.
-- Për versionin e dorëzimit, Codex korrigjoi drejtshkrimin e njoftimit të kërkimit, verifikoi SHA-të dhe atribuimin e commit-eve individuale, plotësoi tabelën e kontributeve dhe përsëriti testet e shfletuesit.
+## Burimet dhe përdorimi i AI-së
 
-## Tetë testet e projektit
+- ChatGPT ndihmoi në hartimin fillestar të HTML-së, CSS-së, JavaScript-it, teksteve edukative, shembujve dhe dokumentimit, si edhe në krijimin e ilustrimeve origjinale `images/financat.svg` dhe `images/kursimi.svg`. Grupi mund t’i përdorë dhe t’i përshtatë këto ilustrime. [Commit-i fillestar `ae8488133c493d380c8db30f793100f28dad89ef`](https://github.com/agonahmeti6-a11y/ProgramimNeWeb2026_GrFinancat/commit/ae8488133c493d380c8db30f793100f28dad89ef)
+- Ridizajnimi u bazua në modelin *FinancaPersonale Website UI Mockup.png* të dhënë në kërkesë. Ilustrimet `images/ballina.webp`, `images/edukimi.webp`, `images/meso.webp` dhe `images/planifikimi.webp` u krijuan me ImageGen për projektin.
+- Chatgpt ndihmoi në ridizajnimin e faqeve, vizatoi `images/marka.svg` dhe `images/ikona-*.svg`, korrigjoi njoftimet, fokusin e kërkimit dhe aksesueshmërinë e formularit, si dhe ekzekutoi testet e automatizuara. Ndryshimet manuale të studentëve janë në tabelën e kontributeve. Rezultate testimi nga studentët nuk janë raportuar.
 
-Tabela pasqyron rezultatet e auditimit për dorëzim, të kryer nga Codex në Windows me Chrome 159.0.8154.59 dhe Chrome DevTools. Të tetë testet kaluan në 360 px dhe 1000 px, me hapje nga disku (`file://`) dhe me HTTP lokal. Konsola regjistroi zero gabime JavaScript në të katër kombinimet. Testet përdorën të dhëna fiktive.
+## Testimi
 
-| Nr. | Hapat | Rezultati i pritur | Rezultati real | Statusi |
-|---|---|---|---|---|
-| 1 | Hap të tri faqet dhe kliko secilën lidhje në menunë lart dhe në fund të faqes. Në ballinë kontrollo dy imazhet dhe dy butonat lidhës. Nga Planifikimi, kliko logon. Në Mëso kontrollo kartelat dhe listën. | Lidhjet hapin faqet përkatëse. Të dy imazhet e ballinës ngarkohen dhe kanë `alt`. Faqja Mëso ka gjashtë kartela dhe katër këshilla. | Punuan 9 nga 9 lidhjet lart dhe 9 nga 9 në fund, të dy butonat dhe logoja. Të dy WebP-të e ballinës u ngarkuan dhe kishin `alt`. U gjetën gjashtë kartela dhe katër këshilla. | PASS |
-| 2 | Cakto gjerësinë e dritares në 360 px dhe 1000 px. Krahaso `scrollWidth` me `clientWidth`, kontrollo kutitë dhe imazhet dhe lëviz me Tab në secilën faqe. | Pa lëvizje horizontale, mbivendosje ose prerje. Kartelat në një kolonë në 360 px dhe tri në 1000 px. Fokus i dukshëm. | Gjerësia e përmbajtjes u barazua me hapësirën e dukshme në të gjashta kombinimet faqe–gjerësi. Kartelat kishin 1 dhe 3 kolona. Pa mbivendosje ose prerje. Tab dha kontur të dukshëm prej 3 px. | PASS |
-| 3 | Në Mëso kërko `INTERESI`, pastaj `  iNtErEsI  `, `PËRBËRË` dhe `kursimi`. | Dy kartelat e interesit për dy kërkimet e para. Nga një kartelë për dy të fundit. | U shfaqën të dyja kartelat e interesit, pastaj vetëm “Interesi i përbërë” dhe vetëm “Kursimi”. | PASS |
-| 4 | Kërko `xyz`, pastaj `kursimi`. Kërko sërish `xyz`, kliko “Pastro kërkimin” dhe shkruaj vetëm hapësira. | Mesazhi shfaqet kur nuk ka kartela dhe hiqet kur ka përputhje. Pastrimi rikthen fokusin dhe të gjashta kartelat. Kërkimi vetëm me hapësira shfaq të gjashta kartelat. | `xyz` shfaqi zero kartela dhe mesazhin “Nuk u gjet asnjë koncept financiar. Provo një fjalë tjetër.” `kursimi` shfaqi një kartelë dhe hoqi mesazhin. Pastrimi riktheu gjashtë kartelat dhe fokusin. Vetëm hapësirat shfaqën gjashtë kartela. | PASS |
-| 5 | Plotëso `A`, `test@example.com`, “Studimet” dhe `120`. Kliko “Shfaq planin”. Provo edhe `A` me hapësira përreth dhe një emër vetëm me hapësira. Provo veçmas emër bosh, email bosh, `test`, `test@@example.com`, objektiv të pazgjedhur dhe shumën `0`, `-1`, `0.011` ose bosh. | Kontrolli JavaScript shfaq mesazhin për tre karaktere. Kontrolli HTML ndalon fushat boshe dhe vlerat e pavlefshme. | Mesazhi “Shkruaj emrin dhe mbiemrin me të paktën 3 karaktere.” u shfaq në të tri provat e JavaScript-it. Në nëntë provat e tjera, shfletuesi ndaloi formularin, fokusoi fushën përkatëse dhe dha një mesazh validimi. | PASS |
-| 6 | Përdor `Arta Test`, `test@example.com`, “Studimet” dhe `120`. Kliko “Shfaq planin”. Përsërite me `0.01` dhe kontrollo rrjetin, URL-në dhe ringarkimin. | Përmbledhje demonstrimi me të dhënat, `120.00 €` dhe pastaj `0.01 €`. Pa dërgim real ose ringarkim. | Përmbledhja tregoi emrin, emailin, objektivin dhe të dyja shumat e pritura. URL-ja dhe dokumenti mbetën të njëjtë. U regjistruan 0 kërkesa rrjeti nga dy dërgimet. | PASS |
-| 7 | Kliko “Shiko rezultatin” pa përgjigje dhe përsërite me vetëm pyetjen e parë të plotësuar. | Në të dy rastet shfaqet kërkesa për t’iu përgjigjur të gjitha pyetjeve. | Në të dy rastet u shfaq “Përgjigju të gjitha pyetjeve para se të shikosh rezultatin.” | PASS |
-| 8 | Zgjidh A, B, C, A, B dhe shfaq rezultatin. Ndrysho vetëm pyetjen 1 në B dhe shfaqe sërish. Kliko “Rifillo kuizin”. Provo ta dorëzosh bosh, pastaj provo B, A, A, B, A. Kontrollo Console gjatë testeve 1–8. | 5/5, pastaj 4/5. Rifillimi heq zgjedhjet dhe rezultatin. Pas rifillimit shfaqet gabim për kuizin bosh dhe 0/5 për të gjitha përgjigjet e gabuara. Pa gabime në Console. | U shfaqën 5/5 dhe 4/5. Rifillimi la 0 zgjedhje dhe rezultat bosh. Pas tij u verifikuan mesazhi i kuizit bosh dhe 0/5. Console regjistroi 0 gabime në të dyja mënyrat e hapjes. | PASS |
+Në auditimin për dorëzim, të tetë testet e automatizuara kaluan në Chrome 159.0.8154.59 në Windows, në **360 px dhe 1000 px**, si me hapje nga disku (`file://`), ashtu edhe me HTTP lokal. Në të katër kombinimet u regjistruan **0 gabime JavaScript**. Testet përdorën të dhëna fiktive.
 
-- **Kontrolle shtesë.** Me skriptin të bllokuar në Chrome, klikimi ose Enter nuk ngarkuan një faqe të re dhe nuk shtuan të dhënat e formularit në URL. Të tri zonat e njoftimeve u gjetën me rolin `status` në pemën e aksesueshmërisë para çdo ndërveprimi. `node --check js/script.js` kaloi.
-- **Pamjet e verifikimit.** Gjashtë pamje të plota PNG, nga një për secilën faqe në secilën gjerësi, u ruajtën lokalisht në dosjen fqinje `Pamje FinancaPersonale`.
-- **Ritestimi pas përmirësimeve.** Codex i përsëriti tetë testet në Chrome 159.0.8154.59, në 360 px dhe 1000 px, me `file://` dhe HTTP lokal. Të tetë kaluan në të katër kombinimet, me 0 gabime në Console. Codex verifikoi gjithashtu që pas pastrimit fokusi kthehet te kërkimi, fusha e emrit lidhet me mesazhin kur është e pavlefshme dhe shënimi i gabimit hiqet pas korrigjimit.
-- **Verifikimi i njoftimit të kërkimit.** Codex përsëriti testet 3, 4, 7 dhe 8 në Chrome 159.0.8154.59 përmes HTTP lokal, në 360 px dhe 1000 px. Të katër kaluan në të dyja gjerësitë. Kërkimi `xyz` shfaqi tekstin e ri dhe asnjë kartelë. Kërkimi `kursimi` e hoqi njoftimin dhe pastrimi riktheu gjashtë kartelat dhe fokusin. Kuizi trajtoi përgjigjet e paplota, shfaqi 5/5, 4/5 dhe 0/5, dhe rifillimi pastroi zgjedhjet dhe rezultatin. Konsola regjistroi 0 gabime JavaScript.
-- **Verifikimi i formularit të planifikimit.** Codex përsëriti testet 2, 5 dhe 6 në Chrome 159.0.8154.59 përmes HTTP lokal, në 360 px dhe 1000 px. Mesazhi “Shkruaj emrin dhe mbiemrin me të paktën 3 karaktere.” u shfaq për `A`, për të njëjtën shkronjë me hapësira rreth saj dhe për një emër vetëm me hapësira. Shfletuesi bllokoi nëntë raste me fusha boshe, email të pavlefshëm ose shumë të pavlefshme. Shumat e vlefshme `120.00 €` dhe `0.01 €` u shfaqën në përmbledhje, pa dërgim të të dhënave. Paraqitja kaloi në të dyja gjerësitë dhe konsola regjistroi 0 gabime JavaScript.
-- **Kufijtë e testimit.** Kontrollet e aksesueshmërisë mbuluan tastierën dhe pemën e aksesueshmërisë së Chrome. Testimi me lexues ekrani mbetet për t’u bërë.
+| Nr. | Hapat | Rezultati i pritur | Rezultati i vëzhguar |
+|---|---|---|---|
+| 1 | Hap të tri faqet dhe ndiq lidhjet e menuve, logon dhe dy butonat në ballinë. Kontrollo imazhet në ballinë dhe përmbajtjen në Mëso. | Lidhjet punojnë, imazhet kanë `alt` dhe Mëso ka gjashtë kartela e katër këshilla. | Punuan 9/9 lidhjet lart, 9/9 poshtë, logoja dhe të dy butonat. U ngarkuan dy imazhe me `alt` dhe u gjetën gjashtë kartela e katër këshilla. |
+| 2 | Në të tri faqet, krahaso `scrollWidth` me `clientWidth` në 360 px dhe 1000 px. Kontrollo imazhet dhe lëviz me Tab. | Pa lëvizje horizontale, mbivendosje ose prerje. Kartelat kalojnë nga një në tri kolona dhe fokusi është i dukshëm. | Të gjashta kombinimet faqe–gjerësi kaluan. Kartelat kishin një dhe tri kolona. Konturi i fokusit ishte 3 px. |
+| 3 | Kërko `INTERESI`, `  iNtErEsI  `, `PËRBËRË` dhe `kursimi`. | Përkatësisht 2, 2, 1 dhe 1 kartela. | U shfaqën të dyja kartelat e interesit në dy kërkimet e para, pastaj vetëm *Interesi i përbërë* dhe vetëm *Kursimi*. |
+| 4 | Kërko `xyz`, pastaj `kursimi`. Kërko sërish `xyz`, pastro kërkimin dhe provo vetëm hapësira. | Njoftimi shfaqet pa përputhje dhe hiqet kur ka rezultat. Pastrimi kthen fokusin dhe gjashtë kartelat. | `xyz` shfaqi “Nuk u gjet asnjë koncept financiar. Provo një fjalë tjetër.” dhe zero kartela. `kursimi` hoqi njoftimin. Pastrimi riktheu fokusin dhe gjashtë kartelat. Vetëm hapësirat shfaqën gjashtë kartela. |
+| 5 | Përdor emailin `test@example.com`, objektivin *Studimet* dhe shumën `120`. Provo si emër `A`, `A` me hapësira përreth dhe vetëm hapësira. Me të dhënat e tjera të vlefshme, provo veçmas emër ose email bosh, email `test` ose `test@@example.com`, objektiv bosh dhe shumë `0`, `-1`, `0.011` ose bosh. | JavaScript-i shfaq gabimin për emrin e shkurtër. HTML-ja bllokon fushat boshe dhe të pavlefshme. | Në tri provat e emrit u shfaq “Shkruaj emrin dhe mbiemrin me të paktën 3 karaktere.” Shfletuesi bllokoi nëntë rastet e tjera, fokusoi fushën përkatëse dhe shfaqi mesazhin e validimit. |
+| 6 | Me `Arta Test`, `test@example.com` dhe *Studimet*, shfaq planin me `120`, pastaj me `0.01`. Kontrollo rrjetin dhe URL-në. | Përmbledhje me `120.00 €` dhe `0.01 €`, pa dërgim ose ringarkim. | Përmbledhja shfaqi emrin, emailin, objektivin dhe të dyja shumat. URL-ja dhe dokumenti mbetën të njëjtë. Pati 0 kërkesa rrjeti. |
+| 7 | Shfaq rezultatin e kuizit bosh, pastaj me vetëm pyetjen e parë të plotësuar. | Në të dyja rastet kërkohen të gjitha përgjigjet. | Në të dyja rastet u shfaq “Përgjigju të gjitha pyetjeve para se të shikosh rezultatin.” |
+| 8 | Provo `A, B, C, A, B`, pastaj ndrysho përgjigjen e parë në `B`. Rifillo, provo dorëzim bosh dhe më pas `B, A, A, B, A`. | Rezultatet 5/5, 4/5 dhe 0/5. Rifillimi pastron zgjedhjet dhe rezultatin. | U verifikuan 5/5, 4/5 dhe 0/5. Rifillimi la zero zgjedhje dhe rezultat bosh. Dorëzimi bosh pas rifillimit shfaqi gabimin. |
+
+Në ritestimet e mëparshme në të dyja gjerësitë kaluan të tetë testet pas përmirësimeve të aksesueshmërisë, testet 3, 4, 7 dhe 8 pas ndryshimit të kërkimit dhe testet 2, 5 dhe 6 pas ndryshimit të formularit.
+
+Me skriptin të bllokuar, klikimi dhe Enter nuk e ringarkuan faqen dhe nuk shtuan të dhëna në URL. U verifikuan tri zonat me rolin `status`, lidhja e fushës së emrit me gabimin dhe heqja e gjendjes së gabimit pas korrigjimit. `node --check js/script.js` kaloi. Aksesueshmëria u kontrollua me tastierë dhe në pemën e aksesueshmërisë së Chrome. Lexuesi i ekranit nuk u testua.
 
 ## Dorëzimi
 
-Repository: `ProgramimNeWeb2026_GrFinancat`. Të dy studentët punojnë në të njëjtin repo me llogaritë e tyre dhe bëjnë commit-e reale. Në Classroom dorëzohen emrat e grupit, linku i repo-s dhe linku i commit-it final deri më 22.12.2026. Prezantimi: 29.12.2026, ora 17:00, Lab V.
+Në Classroom dorëzohen emrat e autorëve, linku i [repository-t publik](https://github.com/agonahmeti6-a11y/ProgramimNeWeb2026_GrFinancat) dhe linku i commit-it përfundimtar deri më **22.12.2026**. Nëse dorëzimi është individual, të dy përdorin të njëjtin link. Prezantimi zhvillohet më **29.12.2026, ora 17:00, në Lab V**.
