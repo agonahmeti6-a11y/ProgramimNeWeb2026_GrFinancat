@@ -55,7 +55,7 @@ if (planForm) {
         const amount = Number(document.getElementById("amount").value);
 
         if (fullname.length < 3) {
-            formResult.textContent = "Emri duhet të ketë të paktën 3 karaktere.";
+            formResult.textContent = "Shkruaj emrin dhe mbiemrin me të paktën 3 karaktere.";
             formResult.classList.add("error");
             nameInput.setAttribute("aria-invalid", "true");
             nameInput.setAttribute("aria-describedby", formResult.id);
